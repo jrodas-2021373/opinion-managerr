@@ -1,0 +1,21 @@
+{
+  // Excluir completas las carpetas de dependencias de la validación
+  "files.exclude": {
+    "**/node_modules": true
+  },
+  "search.exclude": {
+    "**/node_modules": true
+  },
+
+  // deshabilitar validadores que inspeccionan archivos JS/TS en node_modules
+  "javascript.validate.enable": false,
+  "typescript.validate.enable": false,
+
+  // opcional: si usas ESLint y no quieres que analice node_modules
+  "eslint.workingDirectories": [
+    { "mode": "auto" }
+  ],
+  "eslint.exclude": [
+    "node_modules/**"
+  ]
+}
